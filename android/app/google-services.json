@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "910586627749",
+    "project_id": "ejemploflutter-c9886",
+    "storage_bucket": "ejemploflutter-c9886.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910586627749:android:1573a7b81ab06612376f4c",
+        "android_client_info": {
+          "package_name": "com.example.flutter_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL25RqQ3xHnWtcRY6GNFKiD4O7FzD9r58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910586627749:android:65e3de219752174a376f4c",
+        "android_client_info": {
+          "package_name": "com.example.llibres_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL25RqQ3xHnWtcRY6GNFKiD4O7FzD9r58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:910586627749:android:63f267ba5a513c75376f4c",
+        "android_client_info": {
+          "package_name": "com.example.proyecte_cinema"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCL25RqQ3xHnWtcRY6GNFKiD4O7FzD9r58"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
